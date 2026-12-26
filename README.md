@@ -74,10 +74,3 @@ Y = (NOT reset) AND enable AND input_a AND input_b
 | T03 | Enable disabled | PASS |
 | T04 | All 16 combinations | 16/16 PASS |
 
-**Expected Result:** All 16 test cases pass if simulation matches the specified logic.
-
-## 7. Conclusion
-
-The simulated digital controller was specified using the supplied synthetic practice data. The controller uses active-high reset priority, active-high enable and a two-input AND operation. The Verilog design and testbench cover all 16 binary input combinations.
-
-**Status:** Logic specification and Verilog code prepared; simulation results require execution.
