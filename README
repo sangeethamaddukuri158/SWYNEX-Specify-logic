@@ -1,0 +1,10 @@
+Task 01: Specify Logic — Simulated Digital Controller
+1. Overview & Tools Used
+- Project: Simulated Digital Controller (SWYNEX VLSI Design Internship, Curriculum V2 / Task 01).
+- Objective: Specify controller logic, write the truth table and document clock/reset assumptions.
+- Tools Used: Python 3, pandas and CSV/Markdown editor.
+- Environment: Sandbox using synthetic practice data only.
+2. Input Files & Field Definitions
+- practice-data.csv — Original input, unchanged: 16 records (T01–T16) and 6 fields.
+- data-dictionary.csv — Field definitions.
+- validation-template.csv — Validation recording format.
